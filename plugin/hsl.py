@@ -88,7 +88,7 @@ class HslPlugin(BaseGPSPlugin):  # type: ignore[misc]
             "description": "Real-time tracking of HSL "
             "(Helsinki Regional Transport) vehicles via HFP MQTT",
             "icon": "fas fa-train-subway",
-            "category": "custom",
+            "category": "osint",
             "min_poll_interval": 1,
             "hide_cot_type": True,
             "config_fields": [
